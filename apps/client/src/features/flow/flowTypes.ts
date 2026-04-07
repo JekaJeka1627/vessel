@@ -30,7 +30,8 @@ export type NodeTypes =
   | "DECODE_H264"
   | "YOLO_DETECT"
   | "GST_DECODER"
-  | "DECODE_OPUS";
+  | "DECODE_OPUS"
+  | "ANMAD_DETECT";
 
 export type NumberNodeType = {
   number: number;
@@ -115,6 +116,14 @@ export type GstDecoderNodeType = {
   topic: string;
 };
 
+export type AnmadDetectNodeType = {
+  alpha: number;
+  beta: number;
+  k: number;
+  num_motifs: number;
+  alert_topic?: string;
+};
+
 export type YoloDetectNodeType = {
   model_path: string;
   labels_path: string;
@@ -140,7 +149,8 @@ export type DataNodeType =
   | JsonSelectorNodeType
   | YoloDetectNodeType
   | GstDecoderNodeType
-  | CalculationNodeType;
+  | CalculationNodeType
+  | AnmadDetectNodeType;
 
 export type DataNodeTypeType = Record<string, string>;
 

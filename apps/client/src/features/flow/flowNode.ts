@@ -241,4 +241,27 @@ export const DEFINITION_NODE: {
       topic: "STRING",
     },
   },
+  ANMAD_DETECT: {
+    connectors: [
+      { id: `id`, name: "motif_freqs", type: "in" },
+      { id: `id`, name: "result", type: "out" },
+      { id: `id`, name: "anomaly_score", type: "out" },
+      { id: `id`, name: "is_anomaly", type: "out" },
+    ],
+    nodeType: "ANMAD_DETECT",
+    data: {
+      alpha: 0.5,
+      beta: 0.5,
+      k: 2.0,
+      num_motifs: 4,
+      alert_topic: "vessel/anmad/anomaly",
+    },
+    dataType: {
+      alpha: "NUMBER",
+      beta: "NUMBER",
+      k: "NUMBER",
+      num_motifs: "NUMBER",
+      alert_topic: "STRING",
+    },
+  },
 };

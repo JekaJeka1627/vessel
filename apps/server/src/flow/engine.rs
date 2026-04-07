@@ -11,6 +11,7 @@ use tokio::task::JoinHandle;
 use tokio::time;
 use tracing::{error, info};
 
+use crate::flow::nodes::anmad_detect::AnmadDetectNode;
 use crate::flow::nodes::branch::BranchNode;
 use crate::flow::nodes::decode_h264::DecodeH264Node;
 use crate::flow::nodes::decode_opus::DecodeOpusNode;
@@ -220,6 +221,7 @@ impl FlowEngine {
                 self.stream_manager.clone(),
                 self.binary_store.clone(),
             )?)),
+            "ANMAD_DETECT" => Ok(Box::new(AnmadDetectNode::new(&node.data)?)),
 
             _ => Err(anyhow!(
                 "Unknown or unimplemented node type: {}",

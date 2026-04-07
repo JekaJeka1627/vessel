@@ -33,6 +33,7 @@ pub trait ExecutableNode: Send + Sync {
     }
 }
 
+pub mod anmad_detect;
 pub mod branch;
 pub mod calc;
 pub mod decode_h264;
