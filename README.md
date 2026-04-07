@@ -105,6 +105,23 @@ Please visit our Roadmap page below:
 
 [Roadmap Page >](https://vessel.cartesiancs.com/roadmap)
 
+## Remaining Work
+
+- **[Validate the ANMAD flow node]**
+  - Install dependencies, run the Vessel client/server locally, and verify that `ANMAD_DETECT` can be added to a flow and executed end-to-end.
+
+- **[Build companion algorithm nodes]**
+  - Add `TESSERA` and `CADENCE` flow nodes after the initial ANMAD proof of concept is validated.
+
+- **[Wire real payloads]**
+  - Define and test the JSON payload shape for motif frequency vectors so Vessel flow inputs line up cleanly with the notebook and algorithm docs.
+
+- **[Decide productization path]**
+  - Choose whether this stays as a private proof of concept, becomes a PR upstream, or evolves as a separate integration layer around Vessel.
+
+- **[Current working branch]**
+  - Continue from `feat/anmad-flow-node`.
+
 ## Contributing
 
 Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are greatly appreciated.
